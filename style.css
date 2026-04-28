@@ -2,6 +2,7 @@ body {
   /* Ici on utilise le sélecteur body pour appliquer une police et une taille par défaut pour les éléments */
   font-family: 'Manrope', sans-serif;
   font-size: 1em;
+  background-color: #1F2039;
 }
 
 a {
@@ -22,4 +23,22 @@ h1 {
 
 p {
   font-size: 1.1em;
+}
+
+.header, .footer{
+  background-color: #ffffff;
+}
+
+div, a{
+  color: #242424;
+}
+
+p, li, h2{
+  color: #F9F8FF;
+}
+
+.contact, .portfolio{
+  background: linear-gradient(#8E86B5, #ACAEED);
+  font-family: 'Manrope';
+  color: #ffffff;
 }
