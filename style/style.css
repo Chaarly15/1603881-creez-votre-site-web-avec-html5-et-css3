@@ -1,5 +1,6 @@
-* {
+﻿* {
   margin: 0;
+  box-sizing: border-box;
 }
 
 body {
@@ -26,12 +27,20 @@ h1 {
 
 h2 {
   color: #f9f8ff;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.8em;
+}
+
+h3 {
+  color: #a5b4fc;
+  font-family: 'Montserrat', sans-serif;
 }
 
 p,
 li {
-  font-size: 1.1em;
+  font-size: 1em;
   color: #f9f8ff;
+  line-height: 1.65;
 }
 
 header,
@@ -40,12 +49,47 @@ footer {
   padding: 20px 50px;
 }
 
+header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+.nav-logo {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 1.6em;
+  color: #1f2039;
+  letter-spacing: 3px;
+  text-decoration: none;
+}
+
+.nav-logo:hover {
+  text-decoration: none;
+  opacity: 0.75;
+}
+
 .cta {
   display: inline-block;
-  background: linear-gradient(#8e86b5, #acaeed);
+  background: linear-gradient(135deg, #8e86b5, #acaeed);
   color: white;
   border-radius: 50px;
-  padding: 20px 30px;
+  padding: 14px 28px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  font-size: 0.9em;
+}
+
+.cta-outline {
+  background: transparent;
+  border: 2px solid #a5b4fc;
+  color: #a5b4fc !important;
+}
+
+.cta-outline:hover {
+  background: rgba(165, 180, 252, 0.12);
+  text-decoration: none;
 }
 
 a:hover {
@@ -53,16 +97,23 @@ a:hover {
 }
 
 .cta:hover {
-  background: linear-gradient(#696484, #8788ba);
+  background: linear-gradient(135deg, #696484, #8788ba);
   text-decoration: none;
 }
 
 .lien-icone {
   margin-left: 30px;
+  color: #555;
+  font-size: 0.9em;
 }
 
 .lien-icone:hover {
-  opacity: 0.5;
+  opacity: 0.7;
+  text-decoration: underline;
+}
+
+.footer-info {
+  color: #a5b4fc;
 }
 
 section {
@@ -79,4 +130,120 @@ nav {
 
 nav a {
   margin-left: 30px;
+  font-weight: 500;
+  color: #333;
 }
+
+nav a:hover {
+  color: #1f2039;
+}
+
+/* ── FLATICON UICONS ──────────────────────────────────────────────────── */
+.fi {
+  vertical-align: middle;
+  font-size: 1em;
+  margin-right: 6px;
+  position: relative;
+  top: -1px;
+}
+
+.hero-infos .fi {
+  font-size: 1.05em;
+  color: #a5b4fc;
+}
+
+.certif-icon .fi {
+  font-size: 2em;
+  margin-right: 0;
+}
+
+.interet-list .fi {
+  font-size: 1.1em;
+  color: #a5b4fc;
+  margin-right: 10px;
+}
+
+footer .fi {
+  font-size: 1em;
+  color: #8e86b5;
+}
+
+/* ── BOUTON SCROLL TO TOP ─────────────────────────────────────────────── */
+#scroll-top {
+  position: fixed;
+  bottom: 36px;
+  right: 36px;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #8e86b5, #acaeed);
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.3);
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(12px);
+  transition: opacity 0.25s, transform 0.25s;
+  z-index: 200;
+}
+
+#scroll-top.visible {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+
+#scroll-top:hover {
+  background: linear-gradient(135deg, #696484, #8788ba);
+}
+
+#scroll-top .fi {
+  color: white;
+  font-size: 1.1em;
+  margin-right: 0;
+  top: 0;
+}
+
+/* ── ANIMATIONS SCROLL (IntersectionObserver) ─────────────── */
+.scroll-hidden {
+  opacity: 0;
+  transform: translateY(32px);
+  transition: opacity 0.55s ease, transform 0.55s ease;
+}
+
+.scroll-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Délai en cascade pour les éléments enfants répétitifs */
+.metrique-card:nth-child(1),
+.exp-card:nth-child(1),
+.timeline-item:nth-child(1),
+.certif-card:nth-child(1),
+.skill-item:nth-child(1)  { transition-delay: 0s; }
+
+.metrique-card:nth-child(2),
+.exp-card:nth-child(2),
+.timeline-item:nth-child(2),
+.certif-card:nth-child(2),
+.skill-item:nth-child(2)  { transition-delay: 0.08s; }
+
+.metrique-card:nth-child(3),
+.exp-card:nth-child(3),
+.timeline-item:nth-child(3),
+.certif-card:nth-child(3),
+.skill-item:nth-child(3)  { transition-delay: 0.16s; }
+
+.metrique-card:nth-child(4),
+.exp-card:nth-child(4),
+.timeline-item:nth-child(4),
+.skill-item:nth-child(4)  { transition-delay: 0.24s; }
+
+.timeline-item:nth-child(5),
+.skill-item:nth-child(5)  { transition-delay: 0.32s; }
+
+.skill-item:nth-child(6)  { transition-delay: 0.40s; }

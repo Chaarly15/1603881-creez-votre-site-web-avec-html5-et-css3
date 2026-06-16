@@ -1,40 +1,187 @@
-.accueil-photos {
+﻿/* ── HERO ─────────────────────────────────────────────────────────────── */
+.hero {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 88vh;
+  padding: 80px 10%;
+  gap: 60px;
+}
+
+.hero-content {
+  flex: 1;
+}
+
+.hero-tag {
+  color: #a5b4fc;
+  font-size: 0.82em;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+.hero h1 {
+  font-size: 4em;
+  line-height: 1.05;
+  margin-bottom: 16px;
+}
+
+.hero-titre {
+  color: #f9f8ff;
+  font-size: 1.15em;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.hero-tagline {
+  margin-bottom: 28px;
+  font-size: 1em;
+  color: #c5c9f7;
+}
+
+.hero-infos {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 36px;
+}
+
+.hero-infos span {
+  color: #b8bef9;
+  font-size: 0.92em;
+}
+
+.hero-cta {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.hero-photo {
+  flex: 0 0 400px;
+}
+
+.hero-photo img {
+  width: 700px;
+  height: 700px;
+  object-fit: cover;
+  border-radius: 14px;
+  border: 3px solid rgba(165, 180, 252, 0.5);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+}
+
+/* ── MÉTRIQUES ────────────────────────────────────────────────────────── */
+.metriques {
   background-color: white;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 60px 80px;
+  gap: 30px;
+}
+
+.metrique-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  flex: 1;
+  min-width: 160px;
+}
+
+.metrique-chiffre {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 2.6em;
+  font-weight: 700;
+  color: #1f2039;
+  line-height: 1;
+}
+
+.metrique-label {
+  font-size: 0.82em;
+  color: #666;
+  max-width: 160px;
+  margin-top: 8px;
+  line-height: 1.4;
+}
+
+/* ── EXPÉRIENCES ──────────────────────────────────────────────────────── */
+.experiences {
   padding: 80px;
 }
 
-.accueil-photos h2 {
-  color: #242424;
+.experiences h2 {
+  margin-bottom: 50px;
   text-align: center;
-  margin-bottom: 80px;
 }
 
-.accueil-photos div {
+.exp-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+}
+
+.exp-card {
+  background-color: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(165, 180, 252, 0.2);
+  border-radius: 14px;
+  padding: 28px 30px;
+  transition: border-color 0.2s;
+}
+
+.exp-card:hover {
+  border-color: rgba(165, 180, 252, 0.5);
+}
+
+.exp-header {
   display: flex;
-  flex-direction: row;
-  gap: 15px;
-  justify-content: center;
-  margin-bottom: 15px;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
 }
 
-.accueil-introduction {
-  display: flex;
-  flex-direction: row;
-  width: 60%;
-  align-items: flex-start;
-  margin: auto;
+.exp-periode {
+  color: #a5b4fc;
+  font-size: 0.82em;
+  font-weight: 600;
 }
 
-.accueil-introduction h1 {
-  margin-bottom: 15px;
+.exp-badge {
+  background-color: rgba(165, 180, 252, 0.12);
+  color: #a5b4fc;
+  font-size: 0.72em;
+  padding: 3px 12px;
+  border-radius: 20px;
+  border: 1px solid rgba(165, 180, 252, 0.3);
 }
 
-.accueil-introduction p {
-  margin-bottom: 30px;
+.exp-card h3 {
+  font-size: 1em;
+  margin-bottom: 4px;
 }
 
-.accueil-introduction div {
-  padding-right: 80px;
+.exp-entreprise {
+  color: #8e86b5;
+  font-size: 0.88em;
+  margin-bottom: 16px;
+}
+
+.exp-card ul {
+  padding-left: 18px;
+}
+
+.exp-card li {
+  font-size: 0.9em;
+  color: #c8ccf9;
+  margin-bottom: 6px;
+}
+
+/* ── CONTACT ──────────────────────────────────────────────────────────── */
+.section-contact {
+  padding: 80px;
 }
 
 .section-contact h2 {
@@ -46,7 +193,7 @@
 form {
   display: flex;
   flex-direction: column;
-  width: 40%;
+  width: 42%;
   margin: auto;
   color: white;
 }
@@ -66,17 +213,35 @@ form {
 
 input,
 textarea {
-  padding: 15px;
-  border-radius: 3px;
-  border: none;
+  padding: 14px;
+  border-radius: 8px;
+  border: 1px solid rgba(165, 180, 252, 0.2);
+  background: rgba(255, 255, 255, 0.06);
+  color: white;
+  font-family: 'Manrope', sans-serif;
+  font-size: 0.95em;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  border-color: rgba(165, 180, 252, 0.6);
 }
 
 label {
   margin-bottom: 10px;
+  color: #b8bef9;
+  font-size: 0.88em;
 }
 
 input[type='submit'] {
   width: 200px;
-  margin: auto;
-  margin-top: 30px;
+  margin: 30px auto 0;
+  cursor: pointer;
+  background: linear-gradient(135deg, #8e86b5, #acaeed);
+  border: none;
+  color: white;
+  border-radius: 50px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
 }
